@@ -25,3 +25,16 @@ section { padding: 50px 8%; }
     border-radius: 10px;
     box-shadow: 0 2px 8px #00000015;
 }
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+}
+#contactForm input,
+#contactForm textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
