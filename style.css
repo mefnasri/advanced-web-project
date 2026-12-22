@@ -11,3 +11,17 @@ header {
     color: white;
 }
 section { padding: 50px 8%; }
+
+.services-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.service-card {
+    flex: 1;
+    min-width: 180px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000015;
+}
